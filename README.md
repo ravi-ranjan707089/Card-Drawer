@@ -1,7 +1,3 @@
-# Soroban Project
-
-## Project Structure
-
 # CardDrawer – Soroban Smart Contract
 
 ## Project Description
